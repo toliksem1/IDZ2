@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Гра 15 (бот)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Гра 15 — бот</h1>
+
+  <div class="game">
+    <div id="board" class="board"></div>
+
+    <div class="controls">
+      <button id="start">Почати</button>
+      <button id="pause">Пауза</button>
+      <button id="regen">Нова позиція</button>
+
+      <label>
+        Швидкість:
+        <input type="range" id="speed" min="10" max="500" value="100">
+        <span id="speed-label">100 мс</span>
+      </label>
+    </div>
+
+    <div class="status">
+      <p id="message">Натисніть «Почати», щоб бот розв'язав головоломку.</p>
+      <p id="stats"></p>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
